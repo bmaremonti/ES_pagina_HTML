@@ -1,7 +1,7 @@
 :root {
   --color-dark: rgb(53, 53, 53);
   --color-dark-lighter: color-mix(in srgb, var(--color-dark), white 10%);
-  --color-main: rgb(233, 230, 225);
+  --color-main: rgb(232, 228, 221);
   --font-color-white: #f8f8f8;
 }
 
@@ -58,7 +58,7 @@ body {
     text-align: center;
 }
 
-.main {
+.main-style {
     background-color: var(--color-main);
 }
 
