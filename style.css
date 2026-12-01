@@ -58,6 +58,10 @@ body {
   text-decoration: underline;
 }
 
+.dark-link:hover {
+  text-decoration: underline;
+}
+
 .hero-style {
     background: radial-gradient(circle, #e7f2f0 0%, var(--color-gradient));
 }
@@ -67,6 +71,10 @@ body {
     flex-direction: column;
     align-items: center;
     text-align: center;
+}
+
+.lista-spaziata {
+  line-height: 1.8;
 }
 
 .main-style {    
@@ -128,6 +136,7 @@ body {
 
 .aside-layout {
     box-sizing: border-box;
+    /* align-items: center; */
     padding: 1.5rem;
 }
 
@@ -139,6 +148,14 @@ body {
   margin: 10px;
   padding: 1.5rem;
   gap: 0.8rem;
+}
+
+.aside-corsi {
+    text-decoration: none;
+    color: var(--color-gradient);
+    box-sizing: border-box;
+    /* align-items: center; */
+    padding: 1.5rem;
 }
 
 fieldset,
