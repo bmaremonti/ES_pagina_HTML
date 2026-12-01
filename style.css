@@ -8,15 +8,24 @@ body {
   font-family: sans-serif;
 }
 
-.navbar {
+.dark-style {
   position: sticky;
-  top: 0;
   background-color: var(--color-nav);
   color: var(--font-color-white);
 }
 
+.dark-link {
+  text-decoration: none;
+  color: var(--font-color-white);
+  transition: background-color 0.2s ease;
+}
+
+.dark-link:hover {
+  text-decoration: underline;
+}
+
 .hero-style {
-    background-color: rgb(220, 245, 242);
+    background: radial-gradient(circle, #c8ece6 0%, #86c7bc 100%);
 }
 
 .hero-layout {
