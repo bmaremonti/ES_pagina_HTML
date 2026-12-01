@@ -30,7 +30,14 @@ body {
     background-color: var(--color-main);
 }
 
-.footer {
+.footer-style {
     background-color: var(--color-nav);
     color: var(--font-color-white);
+}
+
+.footer-layout {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
 }
