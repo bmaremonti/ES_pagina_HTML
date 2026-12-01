@@ -1,5 +1,6 @@
 :root {
   --bar-bg: rgb(58, 58, 58);
+  --font-color-white: #f8f8f8;
 }
 
 body {
@@ -10,13 +11,15 @@ body {
   position: sticky;
   top: 0;
   background-color: var(--bar-bg);
+  color: var(--font-color-white);
   z-index: 10;
 }
 
 .hero-section {
-    background-color: beige;
+    background-color: rgb(220, 245, 242);
 }
 
 .footer {
     background-color: var(--bar-bg);
+    color: var(--font-color-white);
 }
