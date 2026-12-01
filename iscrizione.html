@@ -25,7 +25,7 @@
     </div>
 </section>
 
-<main class="main-style">
+<main class="main-style main-layout">
     <section>
 
         <h2>Modulo di iscrizione</h2>
@@ -33,7 +33,7 @@
         <form>
             
             <fieldset class="fieldset-style fieldset-layout">
-                <legend>Dati personali</legend>
+                <legend><strong>Dati personali</strong></legend>
 
                 <label for="nome">Nome</label>
                 <input type="text" id="nome" name="nome">
@@ -52,19 +52,24 @@
             </fieldset>
 
             <fieldset class="fieldset-style fieldset-layout">
-                <legend>Dettagli del corso</legend>
+                    <legend><strong>Dettagli del corso</strong></legend>
 
-                <label for="corso">Corso scelto</label>
-                <select id="corso" name="corso"></select>
+                    <label for="corso">Corso scelto</label>
+                    <select id="corso" name="corso"></select>
 
-                <label for="modalita">Modalità</label>
-                <input type="radio" name="modalita" value="online" checked>Online
-                <input type="radio" name="modalita" value="online">In presenza
+                    <label for="modalita">Modalità</label>
 
-                <label for="note">Note</label>
-                <textarea id="note" name="note" rows="4" placeholder="Scrivi qui eventuali richieste..."></textarea>
+                    <div>
+                        <p><input type="radio" name="modalita" value="online" checked>Online</p>
+                        <p></p><input type="radio" name="modalita" value="online">In presenza</p>
+                    </div>
 
-                <input type="checkbox" name="privacy"> Accetto il trattamento dei dati personali
+                    <label for="note">Note</label>
+                    <textarea id="note" name="note" rows="4" placeholder="Scrivi qui eventuali richieste..."></textarea>
+
+                    <div>
+                    <input type="checkbox" name="privacy"> Accetto il trattamento dei dati personali
+                    </div>
             </fieldset>
 
         </form>
