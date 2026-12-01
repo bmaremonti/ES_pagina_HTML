@@ -1,19 +1,87 @@
 :root {
   --color-dark: rgb(53, 53, 53);
   --color-dark-hover: color-mix(in srgb, var(--color-dark), white 10%);
-  --color-body: rgb(232, 228, 221);
+  --color-body: rgb(234, 230, 223);
   --color-field: #c9c4ba; 
-  --color-gradient: #86c7bc;
+  --color-cyan: #86c7bc;
 
   --color-box: #ffffff;
   --color-text: #353535; 
   --color-text-white: #f8f8f8;
 
   --fixed-border-radius: 0.3rem;
+  --fixed-button-padding: 0.3rem;
 }
 
-body {
+body {  
   font-family: sans-serif;
   color: var(--color-text);
   background-color: var(--color-body);
+  display: flex;
+  flex-direction: column;
+}
+
+/* ------ sezioni ------ */
+
+.nav {
+  background-color: var(--color-dark);
+  color: var(--color-text-white);
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero {
+  background: radial-gradient(circle, #e7f2f0 0%, var(--color-cyan));
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.main {
+  display: flex;
+}
+
+.footer {
+  background-color: var(--color-dark);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ------ testo ------ */
+
+.text-white {
+  color: var(--color-text-white);
+}
+.text-link-white {
+  text-decoration: none;
+  color: var(--color-text-white);
+}
+
+.text-link-white:hover {
+  text-decoration: underline;
+}
+
+/* ------ bottoni ------ */
+
+.button-dark {
+    text-decoration: none;
+    color: var(--font-color-white);
+    background-color: var(--color-dark);
+    border-radius: var(--fixed-border-radius);
+    padding: var(--fixed-button-padding)
+}
+
+.button-dark:hover {
+  background-color: var(--color-dark-hover);
+}
+
+.button-dark.active {
+    background-color: var(--color-cyan);
+    color: var(--color-text)
 }

@@ -9,114 +9,110 @@
 
 <body>
 
-    <nav>
-        <a href="index.html"><h2>Web Training</h2></a>
+    <nav class="nav">
+        <a href="index.html" class="text-link-white"><h2>Web Training</h2></a>
         <div>
-            <a href="index.html">Home</a>
-            <a href="corsi.html">Corsi</a>
-            <a href="iscrizione.html">Iscrizione</a>
+            <a href="index.html" class="button-dark">Home</a>
+            <a href="corsi.html" class="button-dark">Corsi</a>
+            <a href="iscrizione.html" class="button-dark active">Iscrizione</a>
         </div>
     </nav>
 
-<section>
-    <div>
+    <section class="hero">
         <h1>Iscriviti a un corso</h1>
         <p>Compila il modulo: ti ricontatteremo entro due giorni lavorativi.</p>
-    </div>
-</section>
-
-<main>
-    <section>
-
-        <h2>Modulo di iscrizione</h2>
-
-        <form>
-            
-            <fieldset>
-                <legend><strong>Dati personali</strong></legend>
-
-                <label for="nome">Nome</label>
-                <input type="text" id="nome" name="nome">
-
-                <label for="cognome">Cognome</label>
-                <input type="text" id="cognome" name="cognome">
-
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email">
-
-                <label for="telefono">Telefono</label>
-                <input type="tel" id="telefono" name="telefono">
-
-                <label for="nascita">Data di nascita</label>
-                <input type="date" id="nascita" name="nascita">
-            </fieldset>
-
-            <fieldset>
-                    <legend><strong>Dettagli del corso</strong></legend>
-
-                    <label for="corso">Corso scelto</label>
-                    <select id="corso" name="corso">
-                        <option value="" disabled selected>-- Seleziona un corso --</option>
-                        <option value="python-base">Python Base</option>
-                        <option value="python-oop-sql">Python OOP e SQL</option>
-                        <option value="web-sviluppo">Sviluppo Web</option>
-                        <option value="automazione-ai">Automazione e AI</option>
-                    </select>
-
-                    <label for="modalita">Modalità</label>
-
-                    <div>
-                        <p><input type="radio" name="modalita" value="online" checked>Online</p>
-                        <p></p><input type="radio" name="modalita" value="online">In presenza</p>
-                    </div>
-
-                    <label for="note">Note</label>
-                    <textarea id="note" name="note" rows="4" placeholder="Scrivi qui eventuali richieste..."></textarea>
-
-                    <div>
-                    <input type="checkbox" name="privacy"> Accetto il trattamento dei dati personali
-                    </div>
-            </fieldset>
-
-        </form>
-
-        <div>
-            <a href="">Invia iscrizione</a>
-            <a href="">Annulla</a>
-        </div>
     </section>
 
-    <aside>
-        
-        <ol>
-            <h2>Come funziona</h2>
-            <li>Compili il modulo</li>
-            <li>Riceviamo la richiesta</li>
-            <li>Ti contattiamo per confermare</li>
-        </ol>
-        
-        <ol>
-            <h2>Orari</h2>      
-            <li>Lun - Ven: 9:00 - 18:00</li>
-            <li>Sabato: 9:00 - 13:00</li>
-        </ol>
+    <main class="main">
+        <section>
 
-    </aside>
-</main>
+            <h2>Modulo di iscrizione</h2>
 
-<footer>
-    <section>
-        <div>
+            <form>
+                
+                <fieldset>
+                    <legend><strong>Dati personali</strong></legend>
+
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome">
+
+                    <label for="cognome">Cognome</label>
+                    <input type="text" id="cognome" name="cognome">
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email">
+
+                    <label for="telefono">Telefono</label>
+                    <input type="tel" id="telefono" name="telefono">
+
+                    <label for="nascita">Data di nascita</label>
+                    <input type="date" id="nascita" name="nascita">
+                </fieldset>
+
+                <fieldset>
+                        <legend><strong>Dettagli del corso</strong></legend>
+
+                        <label for="corso">Corso scelto</label>
+                        <select id="corso" name="corso">
+                            <option value="" disabled selected>-- Seleziona un corso --</option>
+                            <option value="python-base">Python Base</option>
+                            <option value="python-oop-sql">Python OOP e SQL</option>
+                            <option value="web-sviluppo">Sviluppo Web</option>
+                            <option value="automazione-ai">Automazione e AI</option>
+                        </select>
+
+                        <label for="modalita">Modalità</label>
+
+                        <div>
+                            <p><input type="radio" name="modalita" value="online" checked>Online</p>
+                            <p></p><input type="radio" name="modalita" value="online">In presenza</p>
+                        </div>
+
+                        <label for="note">Note</label>
+                        <textarea id="note" name="note" rows="4" placeholder="Scrivi qui eventuali richieste..."></textarea>
+
+                        <div>
+                        <input type="checkbox" name="privacy"> Accetto il trattamento dei dati personali
+                        </div>
+                </fieldset>
+
+            </form>
+
+            <div>
+                <a href="">Invia iscrizione</a>
+                <a href="">Annulla</a>
+            </div>
+        </section>
+
+        <aside>
+            
+            <ol>
+                <h2>Come funziona</h2>
+                <li>Compili il modulo</li>
+                <li>Riceviamo la richiesta</li>
+                <li>Ti contattiamo per confermare</li>
+            </ol>
+            
+            <ol>
+                <h2>Orari</h2>      
+                <li>Lun - Ven: 9:00 - 18:00</li>
+                <li>Sabato: 9:00 - 13:00</li>
+            </ol>
+
+        </aside>
+    </main>
+
+    <footer class="footer">
+        <div class="text-white">
             <strong>Contatti</strong>
             <p>Via Esempio 1, 00100 Roma</p>
-            <p><a href="">info@example.com</a></p>
-            <p><a href="">06 1234 5678</a></p>
+            <p><a href="" class="text-link-white">info@example.com</a></p>
+            <a href="" class="text-link-white">06 1234 5678</a>
         </div>
-        <div>
+        <div class="text-white">
             <p>© 2026 Web Training. Tutti i diritti riservati.</p>
         </div>
-    </section>
-</footer>
+    </footer>
 
 </body>
 </html>
