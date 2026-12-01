@@ -31,7 +31,8 @@
         <h2>Modulo di iscrizione</h2>
 
         <form>
-            <fieldset>
+            
+            <fieldset class="fieldset-style fieldset-layout">
                 <legend>Dati personali</legend>
 
                 <label for="nome">Nome</label>
@@ -50,24 +51,22 @@
                 <input type="date" id="nascita" name="nascita">
             </fieldset>
 
-            <fieldset>
+            <fieldset class="fieldset-style fieldset-layout">
                 <legend>Dettagli del corso</legend>
 
-                <label for="nome">Nome</label>
-                <input type="text" id="nome" name="nome">
+                <label for="corso">Corso scelto</label>
+                <select id="corso" name="corso"></select>
 
-                <label for="cognome">Cognome</label>
-                <input type="text" id="cognome" name="cognome">
+                <label for="modalita">Modalità</label>
+                <input type="radio" name="modalita" value="online" checked>Online
+                <input type="radio" name="modalita" value="online">In presenza
 
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email">
+                <label for="note">Note</label>
+                <textarea id="note" name="note" rows="4" placeholder="Scrivi qui eventuali richieste..."></textarea>
 
-                <label for="telefono">Telefono</label>
-                <input type="tel" id="telefono" name="telefono">
-
-                <label for="nascita">Data di nascita</label>
-                <input type="date" id="nascita" name="nascita">
+                <input type="checkbox" name="privacy"> Accetto il trattamento dei dati personali
             </fieldset>
+
         </form>
 
     </section>

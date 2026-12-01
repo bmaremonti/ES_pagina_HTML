@@ -7,6 +7,7 @@
 
 body {
   font-family: sans-serif;
+  color: #353535;
 }
 
 .nav-height {
@@ -33,6 +34,7 @@ body {
 
 .dark-style {
   position: sticky;
+  top: 0;
   background-color: var(--color-dark);
   color: var(--font-color-white);
 }
@@ -72,4 +74,13 @@ body {
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
+}
+
+.fieldset-style {
+    background-color: #ffffff;
+}
+
+.fieldset-layout {
+    display: flex;
+    flex-direction: column;
 }
