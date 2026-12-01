@@ -1,5 +1,6 @@
 :root {
-  --color-nav: rgb(58, 58, 58);
+  --color-dark: rgb(53, 53, 53);
+  --color-dark-lighter: color-mix(in srgb, var(--color-dark), white 10%);
   --color-main: rgb(233, 230, 225);
   --font-color-white: #f8f8f8;
 }
@@ -8,9 +9,31 @@ body {
   font-family: sans-serif;
 }
 
+.nav-height {
+    min-height: 60px;
+}
+
+.nav-button-style {
+    text-decoration: none;
+    color: var(--font-color-white);
+    padding: 0.4rem 0.85rem;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    transition: background-color 0.2s ease;
+}
+
+.nav-button-style:hover {
+  background-color: var(--color-dark-lighter);
+}
+
+.nav-button-style.active {
+    background-color: #a8d5cb;
+    color: #1f2421;
+}
+
 .dark-style {
   position: sticky;
-  background-color: var(--color-nav);
+  background-color: var(--color-dark);
   color: var(--font-color-white);
 }
 
@@ -40,7 +63,7 @@ body {
 }
 
 .footer-style {
-    background-color: var(--color-nav);
+    background-color: var(--color-dark);
     color: var(--font-color-white);
 }
 
