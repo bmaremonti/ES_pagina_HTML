@@ -27,12 +27,10 @@
 
     <main>
         <section>
-
-            <h2>Modulo di iscrizione</h2>
-
+            <h2 class="">Modulo di iscrizione</h2>
             <form>
                 
-                <fieldset>
+                <fieldset class="box-interno">
                     <legend><strong>Dati personali</strong></legend>
 
                     <label for="nome">Nome</label>
@@ -51,7 +49,7 @@
                     <input type="date" id="nascita" name="nascita">
                 </fieldset>
 
-                <fieldset>
+                <fieldset class="box-interno">
                         <legend><strong>Dettagli del corso</strong></legend>
 
                         <label for="corso">Corso scelto</label>
@@ -87,19 +85,22 @@
         </section>
 
         <aside>
-            
-            <ol>
-                <h2>Come funziona</h2>
-                <li>Compili il modulo</li>
-                <li>Riceviamo la richiesta</li>
-                <li>Ti contattiamo per confermare</li>
-            </ol>
-            
-            <ol>
-                <h2>Orari</h2>      
-                <li>Lun - Ven: 9:00 - 18:00</li>
-                <li>Sabato: 9:00 - 13:00</li>
-            </ol>
+            <h2>Come funziona</h2>            
+            <fieldset class="box-interno">
+                <legend><strong>Invia i tuoi dati</strong></legend>
+                <ol>                
+                    <li>Compili il modulo<hr></li>
+                    <li>Riceviamo la richiesta<hr></li>
+                    <li>Ti contattiamo per confermare<hr></li>
+                </ol>
+            </fieldset>
+            <fieldset class="box-interno">
+                <legend><strong>Orari</strong></legend>
+                <ol>                   
+                    <li>Lun - Ven: 9:00 - 18:00<hr></li>
+                    <li>Sabato: 9:00 - 13:00<hr></li>
+                </ol>
+            </fieldset>
 
         </aside>
     </main>
