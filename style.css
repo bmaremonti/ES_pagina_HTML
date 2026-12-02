@@ -11,6 +11,15 @@
 
   --btn-border-radius: 0.3rem;
   --btn-padding: 0.3rem;
+
+  --fxd-padding: 1.5rem;
+  --fxd-gap: 1rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
 /* ------ body ------ */
@@ -31,10 +40,12 @@ body {
   display: flex;
   flex-direction: column;
   text-align: center;
+  padding: var(--fxd-padding);
 }
 
 .main {
   display: flex;
+  padding: var(--fxd-padding);
 }
 
 /* ------ nav ------ */
@@ -48,7 +59,7 @@ nav {
   flex-direction: row;
   align-items: center;
   justify-content: space-between;  
-  /* padding: 100px;; */
+  padding: var(--fxd-padding);
 }
 
 nav a {
@@ -68,7 +79,18 @@ nav a.active {
 }
 
 nav a.active:hover {
-  text-decoration: underline;
+  background-color: color-mix(in srgb, var(--color-cyan), white 20%);
+}
+/* separa (nel div figlio diretto) home corsi e iscrizioni con valore gap*/
+nav > div { 
+  display: flex;
+  gap: var(--fxd-gap);
+}
+/* aumenta il padding e riallinea */
+nav > div > a {
+  padding: 0.4rem 0.75rem;
+  display: inline-flex;
+  align-items: center;
 }
 
 /* ------ footer ------ */
@@ -80,6 +102,7 @@ footer {
   align-items: center;
   justify-content: space-between;
   color: var(--color-text-white);
+  padding: var(--fxd-padding);
 }
 
 footer a {
