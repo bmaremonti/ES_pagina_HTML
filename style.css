@@ -33,21 +33,6 @@ body {
   margin: 0;
 }
 
-/* ------ sezioni ------ */
-
-.hero {
-  background: radial-gradient(circle, #e7f2f0 0%, var(--color-cyan));
-  display: flex;
-  flex-direction: column;
-  text-align: center;
-  padding: var(--fxd-padding);
-}
-
-.main {
-  display: flex;
-  padding: var(--fxd-padding);
-}
-
 /* ------ nav ------ */
 
 nav {
@@ -58,7 +43,7 @@ nav {
   display: flex;
   flex-direction: row;
   align-items: center;
-  justify-content: space-between;  
+  justify-content: space-between;
   padding: var(--fxd-padding);
 }
 
@@ -90,6 +75,28 @@ nav > div {
 nav > div > a {
   padding: 0.4rem 0.75rem;
   display: inline-flex;
+  align-items: center;
+}
+
+/* ------ hero ------ */
+
+.hero {
+  background: radial-gradient(circle, #e7f2f0 0%, var(--color-cyan));
+  min-height: 10svh;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  padding: var(--fxd-padding);
+  height: 10rem;
+}
+
+/* ------ main ------ */
+
+main {
+  display: flex;
+  padding: var(--fxd-padding);
+  justify-content: space-evenly;
   align-items: center;
 }
 
