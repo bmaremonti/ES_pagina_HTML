@@ -9,8 +9,8 @@
   --color-text: #353535; 
   --color-text-white: #f8f8f8;
 
-  --fixed-border-radius: 0.3rem;
-  --fixed-button-padding: 0.3rem;
+  --btn-border-radius: 0.3rem;
+  --btn-padding: 0.3rem;
 }
 
 /* ------ body ------ */
@@ -21,6 +21,7 @@ body {
   background-color: var(--color-body);
   display: flex;
   flex-direction: column;
+  margin: 0;
 }
 
 /* ------ sezioni ------ */
@@ -46,7 +47,8 @@ nav {
   display: flex;
   flex-direction: row;
   align-items: center;
-  justify-content: space-between;
+  justify-content: space-between;  
+  /* padding: 100px;; */
 }
 
 nav a {
@@ -55,6 +57,17 @@ nav a {
 }
 
 nav a:hover {
+  text-decoration: underline;
+}
+
+nav a.active {
+  background-color: var(--color-cyan);
+  text-decoration: none;
+  color: var(--color-text);
+  border-radius: var(--btn-border-radius);
+}
+
+nav a.active:hover {
   text-decoration: underline;
 }
 
