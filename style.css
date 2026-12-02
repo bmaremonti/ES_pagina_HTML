@@ -1,11 +1,12 @@
 :root {
   --color-dark: rgb(53, 53, 53);
   --color-dark-hover: color-mix(in srgb, var(--color-dark), white 10%);
-  --color-body: rgb(234, 230, 223);
-  --color-field: #c9c4ba; 
+  --color-body: rgb(239, 236, 230);
   --color-cyan: #86c7bc;
 
   --color-box: #ffffff;
+  --color-outline: #dadada; 
+
   --color-text: #353535; 
   --color-text-white: #f8f8f8;
 
@@ -20,6 +21,34 @@
 *::before,
 *::after {
   box-sizing: border-box;
+}
+
+/* ------ stili comuni ------ */
+
+fieldset,
+aside {
+  background-color: var(--color-box);
+  border: 1px solid color-mix(in srgb, var(--color-cyan), white 60%);
+  border-radius: var(--btn-border-radius);
+}
+
+/* ------ input ------ */
+
+input,
+textarea,
+select {
+  background-color: var(--color-box);
+  border: 1px solid var(--color-outline);
+  border-radius: var(--btn-border-radius);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  background-color: var(--color-box);
+  border: 1px solid var(--color-outline);
+  border-radius: var(--btn-border-radius);
+  outline-color: var(--color-cyan)
 }
 
 /* ------ body ------ */
@@ -82,7 +111,6 @@ nav > div > a {
 
 .hero {
   background: radial-gradient(circle, #e7f2f0 0%, var(--color-cyan));
-  min-height: 10svh;
   display: flex;
   flex-direction: column;
   text-align: center;
